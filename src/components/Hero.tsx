@@ -97,6 +97,10 @@ const Hero = () => {
             We welcome motivated students and collaborators interested in computational fluid mechanics, interfacial flows, and fluid-structure interaction. Please schedule an appointment to discuss research opportunities and research group fit.
           </p>
 
+          <p className="mt-2 text-sm text-muted-foreground">
+            Please note that the group is currently unable to offer internship positions. We truly appreciate your interest and regret that we cannot respond individually to internship requests.
+          </p>
+
           <a
             href={links.phdAdmissions}
             target="_blank"

@@ -18,7 +18,7 @@ const JoinUs = () => {
                 Join Us
               </h1>
               <p className="mt-4 text-lg text-muted-foreground max-w-2xl mx-auto">
-                We welcome motivated students and visitors interested in computational fluid mechanics, interfacial flows, multiphase transport, and fluid-structure interaction. Please schedule an appointment to discuss research opportunities and research group fit.
+                We welcome motivated students interested in computational fluid mechanics, interfacial flows, multiphase transport, and fluid-structure interaction. Please schedule an appointment to discuss research opportunities and research group fit.
               </p>
             </div>
 
@@ -28,7 +28,10 @@ const JoinUs = () => {
                 Current Open Positions
               </h3>
               <p className="text-muted-foreground leading-relaxed">
-                The group is growing and prospective PhD students, MTech students, postdoctoral researchers, and visitors are encouraged to get in touch. If there is a formal opening, it will be listed here and circulated through the usual IIT Roorkee channels.
+                The group is growing and prospective PhD students, MTech students, and postdoctoral researchers are encouraged to get in touch. If there is a formal opening, it will be listed here and circulated through the usual IIT Roorkee channels.
+              </p>
+              <p className="mt-4 text-muted-foreground leading-relaxed">
+                Please note that the group is currently unable to offer internship positions. We truly appreciate your interest and regret that we cannot respond individually to internship requests.
               </p>
               <a
                 href={links.phdAdmissions}
@@ -60,7 +63,7 @@ const JoinUs = () => {
             {/* PhD Scholarships */}
             <div className="mb-12">
               <h3 className="text-2xl font-semibold text-primary mb-6">
-                PhD Scholarships (2026 Entry)
+                PhD Scholarships
               </h3>
               <div className="grid gap-4 md:grid-cols-2">
                 <a
@@ -88,20 +91,6 @@ const JoinUs = () => {
                   </h4>
                   <p className="text-sm text-muted-foreground">
                     Graduate admissions pathways for students interested in joining the lab.
-                  </p>
-                </a>
-
-                <a
-                  href="https://www.chinese-scholarship-council.org/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="bg-card border border-border rounded-lg p-6 hover:border-accent transition-colors"
-                >
-                  <h4 className="text-lg font-semibold text-primary mb-2">
-                    CSC Joint Scholarship
-                  </h4>
-                  <p className="text-sm text-muted-foreground">
-                    Joint funding route for eligible PhD applicants.
                   </p>
                 </a>
 
