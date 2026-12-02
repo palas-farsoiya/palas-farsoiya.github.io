@@ -271,9 +271,9 @@ const CourseReader = () => {
 
   return (
     <section className="bg-background">
-      <div className="border-b border-border bg-gradient-to-br from-primary via-primary to-slate-700 text-primary-foreground">
+      <div className="border-b-4 border-brand bg-primary text-primary-foreground">
         <div className="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8">
-          <p className="text-sm font-semibold uppercase tracking-[0.25em] text-primary-foreground/70">
+          <p className="text-sm font-semibold uppercase tracking-[0.25em] text-brand">
             Courses
           </p>
           <h1 className="mt-4 max-w-4xl text-4xl font-semibold tracking-tight sm:text-5xl">

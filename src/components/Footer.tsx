@@ -1,9 +1,9 @@
 const Footer = () => {
   return (
-    <footer className="border-t border-border bg-background">
+    <footer className="border-t-4 border-brand bg-primary">
       <div className="mx-auto max-w-6xl px-4 py-4">
         <div className="text-center">
-          <p className="text-sm text-muted-foreground">
+          <p className="text-sm text-white/70">
             © {new Date().getFullYear()} Palas Kumar Farsoiya. Farsoiya Lab, IIT Roorkee.
           </p>
         </div>

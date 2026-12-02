@@ -30,15 +30,11 @@ const Hero = () => {
                   className="text-accent hover:underline"
                 >
                   IIT Roorkee
-                </a>, where I lead Farsoiya Lab. 
+                </a>, where I lead Farsoiya Lab. My research is on the physics of fluid interfaces: how waves, drops, bubbles, and surfactants exchange mass and momentum, and how these small-scale processes control the behavior of larger multiphase systems.
               </p>
 
               <p>
-                We study how waves interact with droplets and particles to produce complex motion, transport, and collective behavior. Combining high-fidelity simulations with experiments, my research explores how fluid systems retain memory of past interactions and how that memory shapes their future dynamics. My broader goal is to uncover new physical principles of wave mediated transport and use them to develop controllable and programmable fluid systems.
-              </p>
-
-              <p>
-                Before joining IIT Roorkee, I completed my PhD at{' '}
+                I did my PhD at{' '}
                 <a
                   href="https://www.iitb.ac.in/"
                   target="_blank"
@@ -46,8 +42,23 @@ const Hero = () => {
                   className="text-accent hover:underline"
                 >
                   IIT Bombay
-                </a>.
-                I was then a postdoctoral researcher at Princeton University before returning to India to start the group.
+                </a>, working on the theory and simulation of free and forced interfacial waves, and was a postdoctoral researcher at{' '}
+                <a
+                  href="https://www.princeton.edu/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-accent hover:underline"
+                >
+                  Princeton University
+                </a>, using direct numerical simulations to study turbulent multiphase flows such as bubble-mediated gas transfer, breaking waves, and drop breakup. At IIT Roorkee, the group has built numerical methods for surfactant-laden interfaces and applied them to Marangoni spreading and surfactant-modified waves and bubbles.
+              </p>
+
+              <p>
+                Our long-term focus is Faraday waves: the standing waves that appear on a fluid interface when it is shaken vertically. A Faraday wave field can trap, steer, and organize droplets and particles that interact with it. Because the field is built up by past interactions, the system carries a memory of its own history, and that memory shapes its future motion. Combining high-fidelity simulations with experiments, we want to understand how this wave-mediated memory produces coordinated motion, transport, and collective behavior.
+              </p>
+
+              <p>
+                The aim is to turn these principles into applications: fluid systems that can be controlled and programmed, where the forcing of a wave field is used to assemble particles into patterns, sort and transport droplets, and drive mixing and mass transfer across interfaces.
               </p>
             </div>
 
@@ -62,7 +73,7 @@ const Hero = () => {
                       key={link.name}
                       href={link.href}
                       {...(isExternal && { target: '_blank', rel: 'noopener noreferrer' })}
-                      className="inline-flex items-center gap-2 px-4 py-2 text-sm font-medium text-primary border border-border rounded-md hover:bg-muted hover:text-accent transition-colors duration-200"
+                      className="inline-flex items-center gap-2 px-4 py-2 text-sm font-medium text-primary border border-primary/20 rounded-md hover:bg-primary hover:text-white hover:border-primary transition-colors duration-200"
                     >
                       <Icon className="h-4 w-4" />
                       {link.name}
@@ -88,7 +99,7 @@ const Hero = () => {
         </div>
 
         {/* Join Us Callout */}
-        <div className="mt-2 bg-muted/60 border border-border rounded-xl p-4">
+        <div className="mt-2 bg-muted/60 border-l-4 border-brand rounded-md p-4">
           <p className="text-base font-semibold text-primary leading-snug">
             Interested in joining the group? 
           </p>
@@ -105,7 +116,7 @@ const Hero = () => {
             href={links.phdAdmissions}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-block mt-1 px-4 py-2 text-xs font-semibold text-white bg-primary rounded-md hover:opacity-90 transition"
+            className="inline-block mt-1 px-4 py-2 text-xs font-semibold text-brand-foreground bg-brand rounded-md hover:bg-primary hover:text-white transition"
           >
             IIT Roorkee PhD Admissions
           </a>

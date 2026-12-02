@@ -37,7 +37,7 @@ const JoinUs = () => {
                 href={links.phdAdmissions}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex mt-6 items-center px-5 py-3 text-sm font-semibold text-white bg-primary rounded-md hover:bg-primary/90 transition-colors"
+                className="inline-flex mt-6 items-center px-5 py-3 text-sm font-semibold text-brand-foreground bg-brand rounded-md hover:bg-primary hover:text-white transition-colors"
               >
                 Apply via IIT Roorkee PhD Admissions
               </a>
