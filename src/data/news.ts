@@ -13,6 +13,14 @@ export type NewsItem = {
 
 const newsItems: NewsItem[] = [
   {
+    date: "2026-12",
+    title: "Deepak Chauhan and Prashanta Kumar Roy join the group as MTech students.",
+    type: "Students",
+    description:
+      "Deepak will work on enhanced mixing using Faraday waves, and Prashanta on modeling the reaction kinetics of methane pyrolysis. Welcome Deepak and Prashanta!",
+    image: "/iitr-banner.webp",
+  },
+  {
     date: "2026-10",
     title: "Congratulations to Deependra Singh Chauhan on a new paper in Physics of Fluids!",
     type: "Publication",

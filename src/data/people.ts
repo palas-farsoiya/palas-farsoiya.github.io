@@ -47,12 +47,14 @@ export const labMembers: Person[] = [
     role: "MTech Student",
     affiliation: "IIT Roorkee",
     focus: "Enhanced mixing using Faraday waves.",
+    image: "/people/deepak.webp",
   },
   {
     name: "Prashanta Kumar Roy",
     role: "MTech Student",
     affiliation: "IIT Roorkee",
     focus: "Modeling reaction kinetics of methane pyrolysis.",
+    image: "/people/prashanta.webp",
   },
 ];
 
