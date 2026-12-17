@@ -14,10 +14,10 @@ export type NewsItem = {
 const newsItems: NewsItem[] = [
   {
     date: "2026-12",
-    title: "Prof. Harish Dixit, Prof. Ratul Dasgupta and Thomas Bickel visit the Fluid Intelligence Lab.",
+    title: "Harish Dixit (IITH), Ratul Dasgupta (IITB) and Thomas Bickel (Bordeaux) visit the Fluid Intelligence Lab.",
     type: "Visitor",
     description:
-      "Prof. Harish Dixit (IIT Hyderabad), Prof. Ratul Dasgupta (IIT Bombay) and Thomas Bickel (University of Bordeaux) visited the Fluid Intelligence Lab at IIT Roorkee for research discussions. Thank you for visiting!",
+      "Harish Dixit (IITH), Ratul Dasgupta (IITB) and Thomas Bickel (Bordeaux) visited the Fluid Intelligence Lab at IIT Roorkee for research discussions. Thank you for visiting!",
     image: "/news/symposium-visitors.webp",
   },
   {
