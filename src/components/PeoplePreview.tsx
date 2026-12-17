@@ -12,7 +12,7 @@ const PeoplePreview = () => {
             <h2 className="text-3xl font-bold text-primary">Meet the Team</h2>
           </div>
           <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-            Students and collaborators building Farsoiya Lab
+            Students and collaborators building the Fluid Intelligence Lab
           </p>
         </div>
 

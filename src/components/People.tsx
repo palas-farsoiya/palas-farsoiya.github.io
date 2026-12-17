@@ -53,7 +53,7 @@ const People = () => {
                 People
               </h1>
               <p className="mt-4 text-lg text-muted-foreground max-w-2xl mx-auto">
-                Students and collaborators contributing to Farsoiya Lab.
+                Students and collaborators contributing to the Fluid Intelligence Lab.
               </p>
             </div>
 
@@ -102,7 +102,7 @@ const People = () => {
                   </h3>
                   <p className="text-sm font-medium text-accent mt-1">Prospective PhD Student</p>
                   <p className="text-sm text-foreground leading-relaxed mt-3">
-                    Interested in joining Farsoiya Lab? View the IIT Roorkee PhD admissions page and apply.
+                    Interested in joining the Fluid Intelligence Lab? View the IIT Roorkee PhD admissions page and apply.
                   </p>
                 </a>
               </div>

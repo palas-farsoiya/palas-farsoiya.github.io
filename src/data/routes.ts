@@ -8,41 +8,41 @@ export type PageMeta = {
   description: string;
 };
 
-export const siteName = "Farsoiya Lab";
+export const siteName = "Fluid Intelligence Lab";
 
 export const defaultDescription =
-  "Assistant Professor at IIT Roorkee leading Farsoiya Lab, with research spanning multiphase flows, interfacial dynamics, DNS, and fluid-structure interaction.";
+  "Assistant Professor at IIT Roorkee leading the Fluid Intelligence Lab, with research spanning multiphase flows, interfacial dynamics, DNS, and fluid-structure interaction.";
 
 export const pages: PageMeta[] = [
   {
     path: "/",
-    title: "Palas Kumar Farsoiya - Farsoiya Lab",
+    title: "Palas Kumar Farsoiya - Fluid Intelligence Lab",
     description: defaultDescription,
   },
   {
     path: "/research",
     title: "Research",
-    description: "Research at Farsoiya Lab, IIT Roorkee: multiphase flows, surfactant-laden interfaces, Marangoni flows, and wave-particle dynamics.",
+    description: "Research at the Fluid Intelligence Lab, IIT Roorkee: multiphase flows, surfactant-laden interfaces, Marangoni flows, and wave-particle dynamics.",
   },
   {
     path: "/publications",
     title: "Publications",
-    description: "Publications from Palas Kumar Farsoiya and Farsoiya Lab with graphical abstracts and plain-language summaries.",
+    description: "Publications from Palas Kumar Farsoiya and the Fluid Intelligence Lab with graphical abstracts and plain-language summaries.",
   },
   {
     path: "/people",
     title: "People",
-    description: "Students, collaborators, and the principal investigator of Farsoiya Lab at IIT Roorkee.",
+    description: "Students, collaborators, and the principal investigator of the Fluid Intelligence Lab at IIT Roorkee.",
   },
   {
     path: "/join-us",
     title: "Join Us",
-    description: "PhD, MTech, and postdoctoral opportunities in computational fluid mechanics and interfacial flows at Farsoiya Lab, IIT Roorkee.",
+    description: "PhD, MTech, and postdoctoral opportunities in computational fluid mechanics and interfacial flows at the Fluid Intelligence Lab, IIT Roorkee.",
   },
   {
     path: "/news",
     title: "News",
-    description: "Updates from Farsoiya Lab: new students, research visits, talks, and collaborations.",
+    description: "Updates from the Fluid Intelligence Lab: new students, research visits, talks, and collaborations.",
   },
   {
     path: "/contact",
@@ -51,6 +51,6 @@ export const pages: PageMeta[] = [
   },
 ];
 
-/** "Research" -> "Research | Farsoiya Lab"; the home title is used as is. */
+/** "Research" -> "Research | Fluid Intelligence Lab"; the home title is used as is. */
 export const formatTitle = (title: string) =>
   title.includes(siteName) ? title : `${title} | ${siteName}`;

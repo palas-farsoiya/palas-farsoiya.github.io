@@ -52,7 +52,7 @@ const Research = () => {
               <h3 className="text-2xl font-semibold text-primary mb-6">Research Overview</h3>
               <div className="prose prose-lg max-w-none">
                 <p className="mb-6 text-foreground leading-relaxed">
-                  Farsoiya Lab at IIT Roorkee studies how fluid interfaces between liquids, gases, and complex fluids govern transport, deformation, and energy exchange across scales.
+                  The Fluid Intelligence Lab at IIT Roorkee studies how fluid interfaces between liquids, gases, and complex fluids govern transport, deformation, and energy exchange across scales.
                 </p>
                 <p className="mb-6 text-foreground leading-relaxed">
                   Our research focuses on emergent physics in soft-matter and multiphase systems, especially interfacial dynamics in droplets, bubbles, and waves where surface tension, surfactants, and turbulence interact to produce rich nonlinear behavior.

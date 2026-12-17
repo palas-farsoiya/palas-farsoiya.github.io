@@ -10,7 +10,7 @@ export const principalInvestigator = {
   name: "Palas Kumar Farsoiya",
   role: "Assistant Professor",
   affiliation: "Department of Chemical Engineering, IIT Roorkee",
-  bio: "Leads Farsoiya Lab with interests in multiphase flows, interfacial dynamics, DNS, surfactant-laden interfaces, pilot-wave dynamics, and bio-inspired flow control.",
+  bio: "Leads the Fluid Intelligence Lab with interests in multiphase flows, interfacial dynamics, DNS, surfactant-laden interfaces, pilot-wave dynamics, and bio-inspired flow control.",
   image: "/palas-avatar.webp",
 };
 

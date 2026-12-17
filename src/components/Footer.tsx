@@ -4,7 +4,7 @@ const Footer = () => {
       <div className="mx-auto max-w-6xl px-4 py-4">
         <div className="text-center">
           <p className="text-sm text-white/70">
-            © {new Date().getFullYear()} Palas Kumar Farsoiya. Farsoiya Lab, IIT Roorkee.
+            © {new Date().getFullYear()} Palas Kumar Farsoiya. Fluid Intelligence Lab, IIT Roorkee.
           </p>
         </div>
       </div>

@@ -94,9 +94,9 @@ const newsItems: NewsItem[] = [
   },
   {
     date: "2026-01-15",
-    title: "Abhinandan Mohanty joins the Farsoiya Research Group as a PhD candidate.",
+    title: "Abhinandan Mohanty joins the Fluid Intelligence Lab as a PhD candidate.",
     type: "Group",
-    description: "Abhinandan Mohanty joins Farsoiya Research Group as a PhD candidate. Welcome Abhinandan.",
+    description: "Abhinandan Mohanty joins the Fluid Intelligence Lab as a PhD candidate. Welcome Abhinandan.",
     image: "/people/abhinandan.webp",
   },
   {

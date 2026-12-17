@@ -1,4 +1,4 @@
-# Farsoiya Lab website
+# Fluid Intelligence Lab website
 
 Source for https://palas-farsoiya.github.io/, built with Vite, React, TypeScript and Tailwind CSS.
 
