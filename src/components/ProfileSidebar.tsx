@@ -16,12 +16,12 @@ const ProfileSidebar = () => {
       <div className="text-center mb-6">
         <img
           src="/palas-avatar.webp"
-          alt="Dr. Palas Kumar Farsoiya"
+          alt="Palas Kumar Farsoiya"
           width={128}
           height={128}
           className="w-32 h-32 rounded-full mx-auto mb-4 border-2 border-muted object-cover"
         />
-        <h3 className="text-xl font-semibold text-primary mb-2">Dr Palas Kumar Farsoiya</h3>
+        <h3 className="text-xl font-semibold text-primary mb-2">Palas Kumar Farsoiya</h3>
         <p className="text-sm text-muted-foreground mb-2">Assistant Professor, Chemical Engineering</p>
         <div className="flex items-center justify-center gap-1 text-sm text-muted-foreground">
           <MapPin className="h-4 w-4" />

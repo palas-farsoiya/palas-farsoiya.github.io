@@ -34,7 +34,7 @@ const Header = () => {
               className="flex items-center gap-2 text-xl font-bold tracking-tight text-white hover:text-brand transition-colors"
             >
               <span aria-hidden="true" className="inline-block h-5 w-1.5 bg-brand" />
-              Farsoiya Lab
+              Fluid Intelligence Lab
             </Link>
           </div>
 

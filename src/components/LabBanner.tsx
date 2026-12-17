@@ -17,7 +17,7 @@ const LabBanner = () => {
             <div className="p-6 md:p-10 text-white">
               <span aria-hidden="true" className="block h-1 w-12 bg-brand mb-2 md:mb-3" />
               <h2 className="text-2xl md:text-4xl font-bold tracking-tight">
-                Farsoiya Lab, IIT Roorkee
+                Fluid Intelligence Lab, IIT Roorkee
               </h2>
             </div>
           </div>

@@ -17,11 +17,11 @@ const PublicationsPreview = () => {
           </p>
         </div>
 
-        <div className="space-y-6 mb-10">
+        <div className="grid gap-6 lg:grid-cols-2 mb-10">
           {featuredPublications.map((pub) => (
             <div key={pub.doi} className="bg-card border border-border rounded-xl p-6 hover:shadow-lg transition-shadow">
-              <div className="lg:grid lg:grid-cols-12 lg:gap-6 items-start">
-                <div className="lg:col-span-3 mb-4 lg:mb-0">
+              <div className="flex flex-col sm:flex-row gap-4 items-start h-full">
+                <div className="w-full sm:w-2/5 shrink-0">
                   <div className="rounded-lg border border-muted bg-background p-2">
                     <img
                       src={pub.image}
@@ -32,11 +32,11 @@ const PublicationsPreview = () => {
                   </div>
                 </div>
 
-                <div className="lg:col-span-8">
+                <div className="min-w-0">
                   <h3 className="font-semibold text-lg text-primary mb-2 leading-tight">
                     {pub.title}
                   </h3>
-                  <div className="flex flex-wrap items-center gap-2 text-sm text-muted-foreground mb-2">
+                  <div className="flex flex-wrap items-center gap-2 text-sm text-muted-foreground mb-3">
                     <span className="font-medium">{pub.journal}</span>
                     <span>•</span>
                     <span>{pub.year}</span>
@@ -51,10 +51,6 @@ const PublicationsPreview = () => {
                   >
                     View Paper <ExternalLink className="h-3 w-3" />
                   </a>
-                </div>
-
-                <div className="lg:col-span-1 flex justify-end lg:justify-center">
-                  <ExternalLink className="h-5 w-5 text-muted-foreground flex-shrink-0" />
                 </div>
               </div>
             </div>
