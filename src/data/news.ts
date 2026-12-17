@@ -14,11 +14,19 @@ export type NewsItem = {
 const newsItems: NewsItem[] = [
   {
     date: "2026-12",
+    title: "Prof. Harish Dixit, Prof. Ratul Dasgupta and Thomas Bickel visit the Fluid Intelligence Lab.",
+    type: "Visitor",
+    description:
+      "Prof. Harish Dixit (IIT Hyderabad), Prof. Ratul Dasgupta (IIT Bombay) and Thomas Bickel (University of Bordeaux) visited the Fluid Intelligence Lab at IIT Roorkee for research discussions. Thank you for visiting!",
+    image: "/news/symposium-visitors.webp",
+  },
+  {
+    date: "2026-12",
     title: "Deepak Chauhan and Prashanta Kumar Roy join the group as MTech students.",
     type: "Students",
     description:
       "Deepak will work on enhanced mixing using Faraday waves, and Prashanta on modeling the reaction kinetics of methane pyrolysis. Welcome Deepak and Prashanta!",
-    image: "/iitr-banner.webp",
+    image: "/news/deepak-prashanta.webp",
   },
   {
     date: "2026-10",
